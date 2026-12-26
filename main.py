@@ -33,3 +33,4 @@ if __name__ == "__main__":
 
 # Second revision Dec 26: dial, crumb tray, bit -- the
 # three grievances stay in that order.
+# Third pass Dec 26: ran it, output unchanged.
